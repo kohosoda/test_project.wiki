@@ -37,5 +37,8 @@ git push origin <ブランチ名>
 ```
 
 7. main ブランチに「プルリクエスト」を出す。<br>
+<img src="https://github.com/kohosoda/test_project/wiki/images/image_PR.png" width="800px"><br>
+プルリクエストでは、
 ・コードレビューを行う。<br>
-・レビューを経てコード修正が承認されたら、main ブランチに修正を反映させる。<br>
+・レビューを経てコード修正が承認されたら、main ブランチに反映させる。<br>
+※このように、あるブランチ (例.test) を別ブランチ (main) に反映させることを「マージする」と言う。<br>
