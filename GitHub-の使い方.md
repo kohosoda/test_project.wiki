@@ -6,6 +6,8 @@
 ### 分かりやすそうなサイト
 -【GitHub超初心者入門】この前初めてGitHubを使い始めたエンジニア見習いが書くGitHubの使い方と実践
 https://qiita.com/nnahito/items/565f8755e70c51532459
+-【Git】オレならこう説明する！Git初心者への用語説明
+https://qiita.com/nnahito/items/e546b27f73e7be131d4e
 
 ### GitHub を利用してローカル環境で開発する
 1. レポジトリの main ブランチから、編集用のブランチ (例. test ブランチ) を作成する。
