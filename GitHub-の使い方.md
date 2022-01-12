@@ -3,6 +3,10 @@
 ・同一のファイルを複数人が同時に修正した場合でも、ファイル内で変更箇所が被らなければ同時に修正を反映できる。<br>
 ・変更があったファイルを自動検知、そして修正箇所のみを色付きで強調してくれるので、効率的にコードレビューができる。<br>
 
+### 分かりやすそうなサイト
+■ 【GitHub超初心者入門】この前初めてGitHubを使い始めたエンジニア見習いが書くGitHubの使い方と実践～とりあえず一緒に動かしてみようぜ！～
+https://qiita.com/nnahito/items/565f8755e70c51532459
+
 ### GitHub を利用してローカル環境で開発する
 1. レポジトリの main ブランチから、編集用のブランチ (例. test ブランチ) を作成する。
 <img src="https://github.com/kohosoda/test_project/wiki/images/image_branch.png" width="700px">
